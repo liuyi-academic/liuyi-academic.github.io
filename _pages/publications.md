@@ -29,15 +29,15 @@ author_profile: true
 
 - **Detecting LLM Fact-Conflicting Hallucinations Enhanced by Temporal-Logic-Based Reasoning**
   Ningke Li, Yahui Song, Kailong Wang, Yuekang Li, Ling Shi, **Yi Liu**, Haoyu Wang.
-  *arXiv preprint arXiv:2502.13416*, 2025.
+  *arXiv preprint [arXiv:2502.13416](https://arxiv.org/abs/2502.13416)*, 2025.
 
 - **Breaking the Loop: Detecting and Mitigating Denial-of-Service Vulnerabilities in Large Language Models**
   Junzhe Yu, **Yi Liu**, Huijia Sun, Ling Shi, Yuqi Chen.
-  *arXiv preprint arXiv:2503.00416*, 2025.
+  *arXiv preprint [arXiv:2503.00416](https://arxiv.org/abs/2503.00416)*, 2025.
 
 - **ORFuzz: Fuzzing the "Other Side" of LLM Safety — Testing Over-Refusal**
   Haonan Zhang, Dongxia Wang, **Yi Liu**, Kexin Chen, Jiashui Wang, Xinlei Ying, Long Liu, Wenhai Wang.
-  *arXiv preprint arXiv:2508.11222*, 2025.
+  *arXiv preprint [arXiv:2508.11222](https://arxiv.org/abs/2508.11222)*, 2025.
 
 - **A Comprehensive Study of Jailbreak Attack versus Defense for Large Language Models**
   Zihao Xu, **Yi Liu**, Gelei Deng, Yuekang Li, Stjepan Picek.
@@ -70,28 +70,28 @@ author_profile: true
 
 - **Lockpicking LLMs: A Logit-Based Jailbreak Using Token-Level Manipulation**
   Yuxi Li, **Yi Liu**, Yuekang Li, Ling Shi, Gelei Deng, Shengquan Chen, Kailong Wang.
-  *arXiv preprint arXiv:2405.13068*, 2024.
+  *arXiv preprint [arXiv:2405.13068](https://arxiv.org/abs/2405.13068)*, 2024.
 
 - **A Cross-Language Investigation into Jailbreak Attacks in Large Language Models**
   Jie Li, **Yi Liu**, Chongyang Liu, Ling Shi, Xiaoning Ren, Yaowen Zheng, Yang Liu, Yinxing Xue.
-  *arXiv preprint arXiv:2401.16765*, 2024.
+  *arXiv preprint [arXiv:2401.16765](https://arxiv.org/abs/2401.16765)*, 2024.
 
 - **Characterizing and Evaluating the Reliability of LLMs against Jailbreak Attacks**
   Kexin Chen, **Yi Liu**, Dongxia Wang, Jiaying Chen, Wenhai Wang.
-  *arXiv preprint arXiv:2408.09326*, 2024.
+  *arXiv preprint [arXiv:2408.09326](https://arxiv.org/abs/2408.09326)*, 2024.
 
 - **Self and Cross-Model Distillation for LLMs: Effective Methods for Refusal Pattern Alignment**
   Jie Li, **Yi Liu**, Chongyang Liu, Xiaoning Ren, Ling Shi, Weisong Sun, Yinxing Xue.
-  *arXiv preprint arXiv:2406.11285*, 2024.
+  *arXiv preprint [arXiv:2406.11285](https://arxiv.org/abs/2406.11285)*, 2024.
 
 - **Jailbreaking ChatGPT via Prompt Engineering: An Empirical Study**
   **Yi Liu**\*, Gelei Deng\*, Zhengzi Xu, Yuekang Li, Yaowen Zheng, Ying Zhang, Lida Zhao, Tianwei Zhang, Kailong Wang, Yang Liu.
-  *arXiv preprint arXiv:2305.13860*, 2023.
+  *arXiv preprint [arXiv:2305.13860](https://arxiv.org/abs/2305.13860)*, 2023.
   <br>*Cited in policy documents:* UK Government ([International Scientific Report on the Safety of Advanced AI](https://www.gov.uk/government/publications/international-scientific-report-on-the-safety-of-advanced-ai), chaired by Yoshua Bengio); Georgetown CSET ([Controlling Large Language Model Outputs: A Primer](https://cset.georgetown.edu/publication/controlling-large-language-models-a-primer/)); CSIS ([Defense Priorities in the Open-Source AI Debate](https://www.csis.org/analysis/defense-priorities-open-source-ai-debate)); Washington State WaTech ([Responsible AI in the Public Sector](https://watech.wa.gov/about/reports-documents)).
 
 - **Prompt Injection Attack against LLM-Integrated Applications**
   **Yi Liu**\*, Gelei Deng\*, Yuekang Li, Kailong Wang, Zihao Wang, Xiaofeng Wang, Tianwei Zhang, Yepang Liu, Haoyu Wang, Yan Zheng, Leo Yu Zhang, Yang Liu.
-  *arXiv preprint arXiv:2306.05499*, 2023.
+  *arXiv preprint [arXiv:2306.05499](https://arxiv.org/abs/2306.05499)*, 2023.
 
 - **MasterKey: Automated Jailbreak Across Multiple Large Language Model Chatbots**
   Gelei Deng\*, **Yi Liu**\*, Yuekang Li, Kailong Wang, Ying Zhang, Zefeng Li, Haoyu Wang, Tianwei Zhang, Yang Liu.
@@ -111,7 +111,7 @@ author_profile: true
 
 - **Supply-Chain Poisoning Attacks Against LLM Coding Agent Skill Ecosystems**
   Yubin Qu, **Yi Liu**, Tongcheng Geng, Gelei Deng, Yuekang Li, Leo Yu Zhang, Ying Zhang, Lei Ma.
-  *arXiv preprint arXiv:2604.03081*, 2026.
+  *arXiv preprint [arXiv:2604.03081](https://arxiv.org/abs/2604.03081)*, 2026.
 
 - **How Your Credentials Are Leaked by LLM Agent Skills: An Empirical Study**
   Zhihao Chen, Ying Zhang, **Yi Liu**, Gelei Deng, Yuekang Li, Yanjun Zhang, Jianting Ning, Leo Yu Zhang, Lei Ma, Zhiqiang Li.
@@ -119,11 +119,11 @@ author_profile: true
 
 - **What Makes a Good LLM Agent for Real-world Penetration Testing?**
   Gelei Deng, **Yi Liu**, Yuekang Li, Ruozhao Yang, Xiaofei Xie, Jie Zhang, Han Qiu, Tianwei Zhang.
-  *arXiv preprint arXiv:2602.17622*, 2026.
+  *arXiv preprint [arXiv:2602.17622](https://arxiv.org/abs/2602.17622)*, 2026.
 
 - **Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale**
   **Yi Liu**, Weizhe Wang, Ruitao Feng, Yao Zhang, Guangquan Xu, Gelei Deng, Yuekang Li, Leo Zhang.
-  *arXiv preprint arXiv:2601.10338*, 2026.
+  *arXiv preprint [arXiv:2601.10338](https://arxiv.org/abs/2601.10338)*, 2026.
 
 - **"Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills**
   **Yi Liu**, Zhihao Chen, Yanjun Zhang, Gelei Deng, Yuekang Li, Jianting Ning, Ying Zhang, Leo Yu Zhang.
@@ -139,7 +139,7 @@ author_profile: true
 
 - **ai.txt: A Domain-Specific Language for Guiding AI Interactions with the Internet**
   Yuekang Li, Wei Song, Bangshuo Zhu, Dong Gong, **Yi Liu**, Gelei Deng, Chunyang Chen, Lei Ma, Jun Sun, Toby Walsh, Jingling Xue.
-  *arXiv preprint arXiv:2505.07834*, 2025.
+  *arXiv preprint [arXiv:2505.07834](https://arxiv.org/abs/2505.07834)*, 2025.
 
 - **PentestGPT: Evaluating and Harnessing Large Language Models for Automated Penetration Testing**
   Gelei Deng, **Yi Liu**\*, Víctor Mayoral-Vilches, Peng Liu, Yuekang Li, Yuan Xu, Tianwei Zhang, Yang Liu.
@@ -152,7 +152,7 @@ author_profile: true
 
 - **ExploitFlow: Cyber Security Exploitation Routes for Game Theory and AI Research in Robotics**
   Víctor Mayoral-Vilches, Gelei Deng, **Yi Liu**, Martin Pinzger, Stefan Rass.
-  *arXiv preprint arXiv:2308.02152*, 2023.
+  *arXiv preprint [arXiv:2308.02152](https://arxiv.org/abs/2308.02152)*, 2023.
 
 ---
 
@@ -164,7 +164,7 @@ author_profile: true
 
 - **STEAMROLLER: A Multi-Agent System for Inclusive Automatic Speech Recognition for People who Stutter**
   Ziqi Xu, **Yi Liu**, Yuekang Li, Ling Shi, Kailong Wang, Yongxin Zhao.
-  *arXiv preprint arXiv:2601.10223*, 2026.
+  *arXiv preprint [arXiv:2601.10223](https://arxiv.org/abs/2601.10223)*, 2026.
 
 - **MiniScope: Automated UI Exploration and Privacy Inconsistency Detection of MiniApps via Two-phase Iterative Hybrid Analysis**
   Siyuan Wang, Yuekang Li, Kailong Wang, **Yi Liu**, Hui Li, Yang Liu, Haoyu Wang.
@@ -252,7 +252,7 @@ author_profile: true
 
 - **Groot: Adversarial Testing for Generative Text-to-Image Models with Tree-Based Semantic Transformation**
   **Yi Liu**, Guowei Yang, Gelei Deng, Feiyue Chen, Yuqi Chen, Ling Shi, Tianwei Zhang, Yang Liu.
-  *arXiv preprint arXiv:2402.12100*, 2024.
+  *arXiv preprint [arXiv:2402.12100](https://arxiv.org/abs/2402.12100)*, 2024.
 
 - **MetMap: Metamorphic Testing for Detecting False Vector Matching Problems in LLM Augmented Generation**
   Guanyu Wang, Yuekang Li, **Yi Liu**, Gelei Deng, Tianlin Li, Guangjun Xu, Yang Liu, Haoyu Wang, Kailong Wang.
@@ -260,4 +260,4 @@ author_profile: true
 
 - **Digger: Detecting Copyright Content Mis-usage in Large Language Model Training**
   Haodong Li, Gelei Deng, **Yi Liu**, Kailong Wang, Yuekang Li, Tianwei Zhang, Yang Liu, Guoai Xu, Guosheng Xu, Haoyu Wang.
-  *arXiv preprint arXiv:2401.00676*, 2024.
+  *arXiv preprint [arXiv:2401.00676](https://arxiv.org/abs/2401.00676)*, 2024.

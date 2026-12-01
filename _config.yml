@@ -1,12 +1,20 @@
 # Site Settings
 title                    : "Yi Liu"
+# <title> of the landing page. Keep it under ~60 characters: name first, then
+# the affiliation and topic that tell this Yi Liu apart from namesakes.
+title_home               : "Yi Liu — Griffith University | LLM & AI Agent Security"
+# Appended to sub-page titles, e.g. "Publications | Yi Liu — Griffith University".
+title_suffix             : "Yi Liu — Griffith University"
 description              : "Yi Liu — Lecturer (Assistant Professor) at Griffith University"
 url                      : "https://liuyi-academic.github.io"
 repository               : "liuyi-academic/liuyi-academic.github.io"
-keywords                 : "Yi Liu, Yi Liu Griffith, Yi Liu NTU, Yi Liu researcher, Griffith University, LLM Security, AI Agent Security, Software Engineering, Jailbreak, Prompt Injection, PentestGPT, OWASP LLM Top 10, AI Safety, Large Language Model Security, Penetration Testing LLM, Software Testing, AI Coding Agent Vulnerability"
 lang                     : "en"
+# Image used for link previews (Open Graph / Twitter cards).
+og_image                 : "images/profile.jpg"
 
 # SEO Related
+# Paste the verification tokens from Google Search Console / Bing Webmaster
+# Tools here (the "HTML tag" method, content value only).
 google_site_verification :
 bing_site_verification   :
 
@@ -18,11 +26,39 @@ author:
   location         : "Gold Coast, Australia"
   employer         :
   email            : "yi.liu@griffith.edu.au"
+  # Profile links. Every one that is filled in is shown in the sidebar and
+  # listed as `sameAs` in the structured data, which is how search engines and
+  # AI assistants tie this site to the right person.
   googlescholar    : "https://scholar.google.com/citations?user=DcFodKsAAAAJ"
-  github           :
-  linkedin         :
-  orcid            :
-  dblp             :
+  orcid            : "https://orcid.org/0000-0002-4978-127X"
+  institution      : "https://experts.griffith.edu.au/59790"   # Griffith Experts profile
+  dblp             :                                           # full URL, e.g. https://dblp.org/pid/...
+  github           :                                           # username only
+  linkedin         :                                           # the part after linkedin.com/in/
+  # Third-person summary used for structured data and /llms.txt (not shown on
+  # the pages). Keep it factual and in sync with the bio in _pages/about.md.
+  summary: >-
+    Yi Liu is a Lecturer (Assistant Professor) at the School of Information and
+    Communication Technology, Griffith University, Australia, with a Ph.D. from
+    Nanyang Technological University (NTU), Singapore. Yi Liu's research covers
+    LLM security (jailbreak attacks and prompt injection), AI agent security,
+    and software engineering and testing, with papers at IEEE S&P, ACM CCS,
+    USENIX Security, NDSS, ICSE, FSE, ACL, OOPSLA, and ASE. Yi Liu is a core
+    contributor to PentestGPT and co-first author of "Jailbreaking ChatGPT via
+    Prompt Engineering" and "Prompt Injection Attack against LLM-Integrated
+    Applications".
+  # Research topics, used for structured data (`knowsAbout`) and /llms.txt.
+  topics:
+    - "LLM Security"
+    - "AI Agent Security"
+    - "Jailbreak Attacks"
+    - "Prompt Injection"
+    - "AI Safety"
+    - "Large Language Models"
+    - "Penetration Testing"
+    - "Vulnerability Detection"
+    - "Software Engineering"
+    - "Software Testing"
 
 # Reading Files
 include:

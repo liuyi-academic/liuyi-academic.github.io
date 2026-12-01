@@ -1,0 +1,46 @@
+# Selected publications, in display order. Rendered on the landing page and
+# reused for the structured data (ScholarlyArticle) and /llms.txt, so each
+# paper only has to be edited here.
+#
+#   title    plain text
+#   authors  markdown, exactly as it should appear (bold your own name,
+#            `\*` marks equal contribution)
+#   venue    conference or journal with year; leave out for arXiv-only papers
+#   year     publication year
+#   arxiv    arXiv identifier, if there is one (also used as the paper link)
+#   note     optional markdown shown on its own line under the entry
+- title: "Jailbreaking ChatGPT via Prompt Engineering: An Empirical Study"
+  authors: '**Yi Liu**\*, Gelei Deng\*, Zhengzi Xu, Yuekang Li, Yaowen Zheng, Ying Zhang, Lida Zhao, Tianwei Zhang, Kailong Wang, Yang Liu'
+  year: 2023
+  arxiv: "2305.13860"
+  note: '*Cited in policy documents:* UK Government ([International Scientific Report on the Safety of Advanced AI](https://www.gov.uk/government/publications/international-scientific-report-on-the-safety-of-advanced-ai), chaired by Yoshua Bengio); Georgetown CSET ([Controlling Large Language Model Outputs: A Primer](https://cset.georgetown.edu/publication/controlling-large-language-models-a-primer/)); CSIS ([Defense Priorities in the Open-Source AI Debate](https://www.csis.org/analysis/defense-priorities-open-source-ai-debate)); Washington State WaTech ([Responsible AI in the Public Sector](https://watech.wa.gov/about/reports-documents)).'
+
+- title: "Prompt Injection Attack against LLM-Integrated Applications"
+  authors: '**Yi Liu**\*, Gelei Deng\*, Yuekang Li, Kailong Wang, Zihao Wang, Xiaofeng Wang, Tianwei Zhang, Yepang Liu, Haoyu Wang, Yan Zheng, Leo Yu Zhang, Yang Liu'
+  year: 2023
+  arxiv: "2306.05499"
+
+- title: "MasterKey: Automated Jailbreak Across Multiple Large Language Model Chatbots"
+  authors: 'Gelei Deng\*, **Yi Liu**\*, Yuekang Li, Kailong Wang, Ying Zhang, Zefeng Li, Haoyu Wang, Tianwei Zhang, Yang Liu'
+  venue: "NDSS 2024"
+  year: 2024
+  arxiv: "2307.08715"
+
+- title: "PentestGPT: Evaluating and Harnessing Large Language Models for Automated Penetration Testing"
+  authors: 'Gelei Deng, **Yi Liu**\*, Víctor Mayoral-Vilches, Peng Liu, Yuekang Li, Yuan Xu, Tianwei Zhang, Yang Liu'
+  venue: "USENIX Security 2024"
+  year: 2024
+  arxiv: "2308.06782"
+  note: '*Cited in policy documents (arXiv version):* UK Government ([International Scientific Report on the Safety of Advanced AI](https://www.gov.uk/government/publications/international-scientific-report-on-the-safety-of-advanced-ai), chaired by Yoshua Bengio).'
+
+- title: "A Comprehensive Study of Jailbreak Attack versus Defense for Large Language Models"
+  authors: 'Zihao Xu, **Yi Liu**, Gelei Deng, Yuekang Li, Stjepan Picek'
+  venue: "ACL 2024 Findings"
+  year: 2024
+  arxiv: "2402.13457"
+
+- title: "Automatic Web Testing Using Curiosity-Driven Reinforcement Learning"
+  authors: 'Yan Zheng\*, **Yi Liu**\*, Xiaofei Xie, Yepang Liu, Lei Ma, Jianye Hao, Yang Liu'
+  venue: "ICSE 2021"
+  year: 2021
+  arxiv: "2103.06018"

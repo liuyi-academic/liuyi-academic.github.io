@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-description: "Yi Liu — Lecturer (Assistant Professor) at Griffith University. Research in LLM Security, AI Agent Security, and Software Engineering."
+description: "Yi Liu is a Lecturer (Assistant Professor) at Griffith University (Ph.D., NTU Singapore) working on LLM security, AI agent security, and software testing."
 author_profile: true
 redirect_from: 
   - /about/
@@ -32,32 +32,15 @@ My research focuses on **LLM Security**, **AI Agent Security**, and **Software E
 
 For a full list, see the [Publications](/publications/) page.
 
-- **Jailbreaking ChatGPT via Prompt Engineering: An Empirical Study**
-  **Yi Liu**\*, Gelei Deng\*, Zhengzi Xu, Yuekang Li, Yaowen Zheng, Ying Zhang, Lida Zhao, Tianwei Zhang, Kailong Wang, Yang Liu.
-  *arXiv preprint arXiv:2305.13860*, 2023.
-  <br>*Cited in policy documents:* UK Government ([International Scientific Report on the Safety of Advanced AI](https://www.gov.uk/government/publications/international-scientific-report-on-the-safety-of-advanced-ai), chaired by Yoshua Bengio); Georgetown CSET ([Controlling Large Language Model Outputs: A Primer](https://cset.georgetown.edu/publication/controlling-large-language-models-a-primer/)); CSIS ([Defense Priorities in the Open-Source AI Debate](https://www.csis.org/analysis/defense-priorities-open-source-ai-debate)); Washington State WaTech ([Responsible AI in the Public Sector](https://watech.wa.gov/about/reports-documents)).
+{% for p in site.data.selected_publications -%}
+- **{{ p.title }}**
+  {{ p.authors }}.
+  {% if p.venue %}*{{ p.venue }}*.{% else %}*arXiv preprint [arXiv:{{ p.arxiv }}](https://arxiv.org/abs/{{ p.arxiv }})*, {{ p.year }}.{% endif %}
+  {%- if p.note %}
+  <br>{{ p.note }}
+  {%- endif %}
 
-- **Prompt Injection Attack against LLM-Integrated Applications**
-  **Yi Liu**\*, Gelei Deng\*, Yuekang Li, Kailong Wang, Zihao Wang, Xiaofeng Wang, Tianwei Zhang, Yepang Liu, Haoyu Wang, Yan Zheng, Leo Yu Zhang, Yang Liu.
-  *arXiv preprint arXiv:2306.05499*, 2023.
-
-- **MasterKey: Automated Jailbreak Across Multiple Large Language Model Chatbots**
-  Gelei Deng\*, **Yi Liu**\*, Yuekang Li, Kailong Wang, Ying Zhang, Zefeng Li, Haoyu Wang, Tianwei Zhang, Yang Liu.
-  *NDSS 2024*.
-
-- **PentestGPT: Evaluating and Harnessing Large Language Models for Automated Penetration Testing**
-  Gelei Deng, **Yi Liu**\*, Víctor Mayoral-Vilches, Peng Liu, Yuekang Li, Yuan Xu, Tianwei Zhang, Yang Liu.
-  *USENIX Security 2024*.
-  <br>*Cited in policy documents (arXiv version):* UK Government ([International Scientific Report on the Safety of Advanced AI](https://www.gov.uk/government/publications/international-scientific-report-on-the-safety-of-advanced-ai), chaired by Yoshua Bengio).
-
-- **A Comprehensive Study of Jailbreak Attack versus Defense for Large Language Models**
-  Zihao Xu, **Yi Liu**, Gelei Deng, Yuekang Li, Stjepan Picek.
-  *ACL 2024 Findings*.
-
-- **Automatic Web Testing Using Curiosity-Driven Reinforcement Learning**
-  Yan Zheng\*, **Yi Liu**\*, Xiaofei Xie, Yepang Liu, Lei Ma, Jianye Hao, Yang Liu.
-  *ICSE 2021*.
-
+{% endfor -%}
 # Awards & Honors
 
 - *2026*: Bug Bounty (Codex), OpenAI

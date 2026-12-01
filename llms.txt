@@ -1,0 +1,58 @@
+---
+layout: none
+permalink: /llms.txt
+sitemap: false
+---
+{%- comment -%}
+  Plain-markdown summary of the site for AI assistants and agents
+  (https://llmstxt.org). Built from _config.yml and _data, so it stays in sync
+  with the pages; there is nothing to edit here when papers or news change.
+{%- endcomment -%}
+# {{ site.author.name }}
+
+> {{ site.author.summary | strip }}
+
+- Position: Lecturer (Assistant Professor), School of Information and Communication Technology, Griffith University
+- Location: {{ site.author.location }}
+- Email: {{ site.author.email }}
+- Research topics: {{ site.author.topics | join: ", " }}
+- Homepage: {{ site.url }}/
+- Last updated: {{ site.time | date: "%Y-%m-%d" }}
+
+## Pages
+
+- [About]({{ site.url }}/): biography, selected publications, awards, education, work experience, professional service, and students supervised
+- [Publications]({{ site.url }}/publications/): full publication list grouped by research area
+- [News]({{ site.url }}/news/): paper acceptances, awards, and appointments
+
+## Selected publications
+{% for p in site.data.selected_publications %}
+{%- assign authors = p.authors | remove: "**" | remove: "\*" -%}
+{%- capture venue %}{% if p.venue %}{{ p.venue }}{% else %}arXiv preprint, {{ p.year }}{% endif %}{% endcapture %}
+- {% if p.arxiv %}[{{ p.title }}](https://arxiv.org/abs/{{ p.arxiv }}){% else %}{{ p.title }}{% endif %}: {{ authors }}. {{ venue }}.
+{%- endfor %}
+
+## Recent news
+{% for item in site.data.news limit: 10 %}
+- {{ item.date }}: {{ item.text }}
+{%- endfor %}
+
+## Profiles
+{% if site.author.googlescholar %}
+- [Google Scholar]({{ site.author.googlescholar }})
+{%- endif %}
+{%- if site.author.orcid %}
+- [ORCID]({{ site.author.orcid }})
+{%- endif %}
+{%- if site.author.institution %}
+- [Griffith Experts]({{ site.author.institution }})
+{%- endif %}
+{%- if site.author.dblp %}
+- [DBLP]({{ site.author.dblp }})
+{%- endif %}
+{%- if site.author.github %}
+- [GitHub](https://github.com/{{ site.author.github }})
+{%- endif %}
+{%- if site.author.linkedin %}
+- [LinkedIn](https://www.linkedin.com/in/{{ site.author.linkedin }})
+{%- endif %}
