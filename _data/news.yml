@@ -1,6 +1,8 @@
 # News entries, newest first. Rendered on the landing page (top 10) and the
 # full /news/ page. `date` is the year label; `text` is markdown.
 - date: "2026"
+  text: 'Invited to serve as **PC Member for ISSTA 2027**.'
+- date: "2026"
   text: 'Paper accepted at **AAAI 2027** (AI for Social Impact Track) — accessible audio CAPTCHAs via human–AI perceptual asymmetry.'
 - date: "2026"
   text: 'Paper accepted at **USENIX Security 2027** — understanding and detecting permission-check bypass in agent harnesses.'
