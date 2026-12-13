@@ -14,7 +14,7 @@ I am a Lecturer (Assistant Professor) at the [School of Information and Communic
 
 I received my Ph.D. from the [School of Computer Science and Engineering](https://www.ntu.edu.sg/computing) at [Nanyang Technological University (NTU)](https://www.ntu.edu.sg/), Singapore, advised by [Prof. Yang Liu](https://personal.ntu.edu.sg/yangliu/) and working closely with [Prof. Tianwei Zhang](https://personal.ntu.edu.sg/tianwei.zhang/). I obtained my Bachelor's degree from [Southern University of Science and Technology (SUSTech)](https://www.sustech.edu.cn/en/) with **Summa Cum Laude** (Top 10 in ~1000), advised by [Prof. Yepang Liu](https://yepangliu.github.io/).
 
-My research focuses on **LLM Security**, **AI Agent Security**, and **Software Engineering/Testing**. I have published various papers at top venues including IEEE S&P, ACM CCS, USENIX Security, NDSS, ICSE, FSE, ACL, OOPSLA, and ASE. My work has been cited by [OWASP LLM Top 10](https://owasp.org/www-project-top-10-for-large-language-model-applications/), [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/), [NIST](https://www.nist.gov/), [Google DeepMind](https://deepmind.google/), [OpenAI](https://openai.com/), and [NVIDIA](https://www.nvidia.com/), and in policy documents including the UK Government's [International Scientific Report on the Safety of Advanced AI](https://www.gov.uk/government/publications/international-scientific-report-on-the-safety-of-advanced-ai) (chaired by Turing Award winner Yoshua Bengio) and reports by [RAND](https://www.rand.org/pubs/research_reports/RRA4983-1.html), [CSET](https://cset.georgetown.edu/publication/controlling-large-language-models-a-primer/), and [CSIS](https://www.csis.org/analysis/defense-priorities-open-source-ai-debate). I am a core contributor to [PentestGPT](https://github.com/GreyDGL/PentestGPT) (11k+ stars) and have discovered security vulnerabilities in major AI coding agents including OpenHands, Claude Code, Codex, and Gemini CLI.
+My research focuses on **LLM Security**, **AI Agent Security**, and **Software Engineering/Testing**. I have published various papers at top venues including IEEE S&P, ACM CCS, USENIX Security, NDSS, ICSE, FSE, ACL, OOPSLA, and ASE. My work has been cited by [OWASP LLM Top 10](https://owasp.org/www-project-top-10-for-large-language-model-applications/), [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/), [NIST](https://www.nist.gov/), [Google DeepMind](https://deepmind.google/), [OpenAI](https://openai.com/), and [NVIDIA](https://www.nvidia.com/), and in policy documents including the UK Government's [International Scientific Report on the Safety of Advanced AI](https://www.gov.uk/government/publications/international-scientific-report-on-the-safety-of-advanced-ai) (chaired by Turing Award winner Yoshua Bengio) and reports by [RAND](https://www.rand.org/pubs/research_reports/RRA4983-1.html), [CSET](https://cset.georgetown.edu/publication/controlling-large-language-models-a-primer/), and [CSIS](https://www.csis.org/analysis/defense-priorities-open-source-ai-debate). I am a core contributor to [PentestGPT](https://github.com/GreyDGL/PentestGPT) (16k+ stars) and have discovered security vulnerabilities in major AI coding agents including OpenHands, Claude Code, Codex, and Gemini CLI. My work has been featured by [ABC News](https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210) and [other media](#media-coverage).
 
 **I am actively recruiting self-motivated PhD students and research interns. If you are interested in AI Security or Software Engineering research, please feel free to [email me](mailto:yi.liu@griffith.edu.au)!**
 
@@ -41,6 +41,10 @@ For a full list, see the [Publications](/publications/) page.
   {%- endif %}
 
 {% endfor -%}
+# Media Coverage
+
+{% for m in site.data.media %}[{{ m.outlet }}]({{ m.url }}){% if m.country %} ({{ m.country }}){% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}.
+
 # Awards & Honors
 
 - *2026*: Bug Bounty (Codex), OpenAI
@@ -98,5 +102,5 @@ For a full list, see the [Publications](/publications/) page.
 
 # Open Source Contributions & Vulnerability Discoveries
 
-- [**PentestGPT**](https://github.com/GreyDGL/PentestGPT) (GitHub Stars: 11k+) — Core contributor to the LLM-empowered penetration testing tool.
+- [**PentestGPT**](https://github.com/GreyDGL/PentestGPT) (GitHub Stars: 16k+) — Core contributor to the LLM-empowered penetration testing tool.
 - Discovered security vulnerabilities in major AI coding agents: **OpenHands**, **Claude Code**, **Gemini CLI**, and others.

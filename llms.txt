@@ -21,7 +21,7 @@ sitemap: false
 
 ## Pages
 
-- [About]({{ site.url }}/): biography, selected publications, awards, education, work experience, professional service, and students supervised
+- [About]({{ site.url }}/): biography, selected publications, media coverage, awards, education, work experience, professional service, and students supervised
 - [Publications]({{ site.url }}/publications/): full publication list grouped by research area
 - [News]({{ site.url }}/news/): paper acceptances, awards, and appointments
 
@@ -35,6 +35,11 @@ sitemap: false
 ## Recent news
 {% for item in site.data.news limit: 10 %}
 - {{ item.date }}: {{ item.text }}
+{%- endfor %}
+
+## Media coverage
+{% for m in site.data.media %}
+- {{ m.outlet }}{% if m.country %} ({{ m.country }}){% endif %}: [{{ m.title }}]({{ m.url }})
 {%- endfor %}
 
 ## Profiles

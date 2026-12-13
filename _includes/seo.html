@@ -180,6 +180,20 @@ belong here (no search-result URLs, no project repositories). {%- endcomment -%}
       "datePublished": {{ p.year | append: "" | jsonify }}
     }
     {%- endfor %}
+    {%- for m in site.data.media -%}
+    ,
+    {
+      "@type": "NewsArticle",
+      "headline": {{ m.title | jsonify }},
+      "url": {{ m.url | jsonify }},
+      "datePublished": {{ m.date | jsonify }},
+      {%- if m.author %}
+      "author": { "@type": "Person", "name": {{ m.author | jsonify }} },
+      {%- endif %}
+      "publisher": { "@type": "NewsMediaOrganization", "name": {{ m.outlet | jsonify }} },
+      "mentions": { "@id": {{ person_id | jsonify }} }
+    }
+    {%- endfor %}
     {%- else %}
     {
       "@type": "Person",

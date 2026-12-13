@@ -46,7 +46,9 @@ author:
     USENIX Security, NDSS, ICSE, FSE, ACL, OOPSLA, and ASE. Yi Liu is a core
     contributor to PentestGPT and co-first author of "Jailbreaking ChatGPT via
     Prompt Engineering" and "Prompt Injection Attack against LLM-Integrated
-    Applications".
+    Applications". Yi Liu's research has been reported by ABC News (Australia),
+    Lianhe Zaobao and TODAY (Singapore), TechRadar, Tom's Hardware, and Digital
+    Trends.
   # Research topics, used for structured data (`knowsAbout`) and /llms.txt.
   topics:
     - "LLM Security"
