@@ -101,6 +101,14 @@ author_profile: true
 
 ## AI Agent & Software Supply Chain Security
 
+- **LatentTriad: Pre-Action Representation Probing for Malicious Agent Skill Detection**
+  Zhe Yu, **Yi Liu**, Ying Zhang, Simin Chen.
+  *ICLR 2027*.
+
+- **MaliciousSkillBench: A Comprehensive Benchmark for Malicious Agent Skill Detection**
+  Yue Wang, **Yi Liu**, Gelei Deng, Ying Zhang, Yuekang Li, Yutao Wu, Zhenyu Chen, Leo Yu Zhang.
+  *ICLR 2027*.
+
 - **Silent and Costly: Characterizing and Detecting Prompt-Caching Mis-Integration in LLM Agents**
   Ruoqi Guo, Ying Zhang, **Yi Liu**, Gelei Deng, Yuekang Li, Yepang Liu, Leo Zhang.
   *ICSE 2027*.
