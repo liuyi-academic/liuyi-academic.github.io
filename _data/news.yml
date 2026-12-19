@@ -1,6 +1,8 @@
 # News entries, newest first. Rendered on the landing page (top 10) and the
 # full /news/ page. `date` is the year label; `text` is markdown.
 - date: "2026"
+  text: 'Two more papers accepted at **ICSE 2027** — on differential testing of overeager behavior in coding-agent harnesses (DiffScope) and measuring complexity beyond code in LLM-integrated applications (HECATE).'
+- date: "2026"
   text: 'Two papers accepted at **ICLR 2027** — on detecting malicious agent skills via pre-action representation probing (LatentTriad) and a comprehensive benchmark for malicious agent skill detection (MaliciousSkillBench).'
 - date: "2026"
   text: 'Our work on PentestGPT was featured by [**ABC News**](https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210).'

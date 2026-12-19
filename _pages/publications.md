@@ -101,6 +101,10 @@ author_profile: true
 
 ## AI Agent & Software Supply Chain Security
 
+- **DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses**
+  Yubin Qu, **Yi Liu**, Ying Zhang, Gelei Deng, Yuekang Li, Yanjun Zhang, Leo Zhang.
+  *ICSE 2027*.
+
 - **LatentTriad: Pre-Action Representation Probing for Malicious Agent Skill Detection**
   Zhe Yu, **Yi Liu**, Ying Zhang, Simin Chen.
   *ICLR 2027*.
@@ -165,6 +169,10 @@ author_profile: true
 ---
 
 ## Software Testing & Analysis
+
+- **HECATE: Measuring Complexity Beyond Code in LLM-Integrated Applications**
+  Zihao Xu, Yuekang Li, Gelei Deng, **Yi Liu**, Zhenchang Xing.
+  *ICSE 2027*.
 
 - **SAF: An AI-Agent-Ready and Browser-Accessible Static Analysis Framework for LLVM IR**
   Yuekang Li, Wei Li, Wei Song, **Yi Liu**, Gelei Deng.
